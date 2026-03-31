@@ -1,0 +1,34 @@
+<div class="page-header">
+    <div>
+        <h1 style="font-size: 2rem; font-weight: 700;">Overview Dashboard</h1>
+        <p style="color: var(--text-muted); font-size: 0.875rem;">Welcome back! Here's what's happening today.</p>
+    </div>
+</div>
+
+<div class="stat-cards-grid">
+    <div class="stat-card">
+        <div class="stat-card-info">
+            <h3>Total Products</h3>
+            <div class="display-4">
+                <%= productsCount %>
+            </div>
+            <a href="/admin/products" class="btn btn-link p-0 mt-2 text-decoration-none fw-600"
+                style="font-size: 0.875rem;">
+                Manage Products →
+            </a>
+        </div>
+    </div>
+
+    <div class="stat-card">
+        <div class="stat-card-info">
+            <h3>Total Categories</h3>
+            <div class="display-4">
+                <%= categoriesCount %>
+            </div>
+            <a href="/admin/categories" class="btn btn-link p-0 mt-2 text-decoration-none fw-600"
+                style="font-size: 0.875rem;">
+                Manage Categories →
+            </a>
+        </div>
+    </div>
+</div>
